@@ -184,3 +184,23 @@ training:
 단순 SVI/SDI 계산은 GPU가 필요하지 않다.  
 GPU는 슬러지 발생량 예측, 시계열 수질 데이터 학습, 이상징후 탐지와 같은 ML/DL 확장 단계에서 사용한다.  
 실제 데이터와 학습 결과가 없는 상태에서 성능 수치, 정확도, RMSE, MAE, R² 값을 임의로 작성하지 않는다.
+
+## 예시 데이터 기반 모델 실행 결과
+
+아래 결과는 `src/ml_dl_demo.py`를 합성 예시 데이터로 학습·실행한 결과이며, 실제 운영 성능이 아니다.
+
+### RandomForest
+
+![RandomForest 실행 결과](./assets/images/result_01_randomforest.png)
+
+### XGBoost
+
+![XGBoost 실행 결과](./assets/images/result_02_xgboost.png)
+
+### LSTM
+
+![LSTM 실행 결과](./assets/images/result_03_lstm.png)
+
+### Bi-LSTM
+
+![Bi-LSTM 실행 결과](./assets/images/result_04_bilstm.png)
